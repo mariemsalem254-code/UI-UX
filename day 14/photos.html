@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Drag and Drop</title>
+	<style>
+		body {
+			margin: 0;
+			font-family: sans-serif;
+			background: #f0f8ff;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			padding: 40px 20px;
+		}
+		#right, #left {
+			display: flex;
+			flex-wrap: nowrap;
+			justify-content: center;
+			gap: 10px;
+			overflow-x: auto;
+			padding: 10px;
+			width: 100%;
+			max-width: 1000px;
+			min-height: 120px;
+			border-radius: 12px;
+			border: 3px dashed #0077cc;
+			background: linear-gradient(to bottom right, #ffffff, #d0eaff);
+		}
+		#left {
+			margin-top: 40px;
+			height: 200px;
+			flex-wrap: wrap;
+			align-content: center;
+		}
+		img {
+			width: 100px;
+			height: 100px;
+			border: 3px solid #0077cc;
+			border-radius: 8px;
+			cursor: grab;
+			flex-shrink: 0;
+		}
+	</style>
+</head>
+<body>
+	<div id="right">
+		<img src="UP/1.jpg" draggable="true">
+		<img src="UP/2.jpg" draggable="true">
+		<img src="UP/3.jpg" draggable="true">
+		<img src="UP/4.jpg" draggable="true">
+		<img src="UP/5.jpg" draggable="true">
+		<img src="UP/6.jpg" draggable="true">
+		<img src="UP/7.jpg" draggable="true">
+		<img src="UP/8.jpg" draggable="true">
+		<img src="UP/9.jpg" draggable="true">
+	</div>
+
+	<section id="left"></section>
+
+	<script>
+		let dragged;
+
+		document.querySelectorAll('img').forEach(img => {
+			img.addEventListener('dragstart', e => {
+				dragged = e.target;
+			});
+		});
+
+		[left, right].forEach(zone => {
+			zone.addEventListener('dragover', e => e.preventDefault());
+			zone.addEventListener('drop', e => {
+				e.preventDefault();
+				if (dragged && zone !== dragged.parentNode) {
+					zone.appendChild(dragged);
+				}
+			});
+		});
+	</script>
+</body>
+</html>

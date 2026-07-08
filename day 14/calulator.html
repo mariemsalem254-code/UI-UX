@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Math Operations</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f0f0f0;
+    }
+
+    .outer-box {
+      background-color: gold;
+      padding: 30px;
+      border-radius: 15px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .box {
+      flex: 1;
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+    }
+
+    .addition {
+      background-color: orange;
+    }
+
+    .multiplication {
+      background-color: green;
+    }
+
+    .title {
+      font-size: 1.5em;
+      margin-bottom: 15px;
+    }
+
+    .inputs {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    input[type="number"] {
+      width: 60px;
+      padding: 5px;
+      font-size: 1em;
+      text-align: center;
+    }
+
+    .result {
+      font-size: 1.2em;
+      font-weight: bold;
+      min-width: 40px;
+      text-align: center;
+    }
+
+    span {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="outer-box">
+    <!-- Addition Section -->
+    <div class="box addition">
+      <div class="title">ADDITION</div>
+      <div class="inputs">
+        <input type="number" id="add1" value="0">
+        <span>+</span>
+        <input type="number" id="add2" value="0">
+        <span>=</span>
+        <span class="result" id="addResult">0</span>
+      </div>
+    </div>
+
+    <!-- Multiplication Section -->
+    <div class="box multiplication">
+      <div class="title">MULTIPLICATION</div>
+      <div class="inputs">
+        <input type="number" id="mul1" value="0">
+        <span>×</span>
+        <input type="number" id="mul2" value="0">
+        <span>=</span>
+        <span class="result" id="mulResult">0</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const add1 = document.getElementById('add1');
+    const add2 = document.getElementById('add2');
+    const addResult = document.getElementById('addResult');
+
+    const mul1 = document.getElementById('mul1');
+    const mul2 = document.getElementById('mul2');
+    const mulResult = document.getElementById('mulResult');
+
+    function update() {
+      addResult.textContent = Number(add1.value) + Number(add2.value);
+      mulResult.textContent = Number(mul1.value) * Number(mul2.value);
+    }
+
+    add1.addEventListener('input', update);
+    add2.addEventListener('input', update);
+    mul1.addEventListener('input', update);
+    mul2.addEventListener('input', update);
+
+    update(); // Initial calculation
+  </script>
+
+</body>
+</html>

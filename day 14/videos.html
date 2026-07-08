@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecture Viewer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fdf6e3;
+    }
+
+    .main-container {
+      display: flex;
+      height: 100vh;
+      padding: 20px;
+      background: linear-gradient(135deg, #f90, #ffa500);
+      border-radius: 20px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 200px;
+      background-color: #fff8e1;
+      padding: 20px;
+      border-radius: 15px;
+      margin-right: 20px;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 10px;
+      border: 2px solid #0077cc;
+      border-radius: 8px;
+      background-color: #fff;
+      color: #0077cc;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.6s ease, background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .sidebar button:hover {
+      animation: spinOnce 0.6s ease;
+    }
+
+    .sidebar button.active {
+      background-color: #0077cc;
+      color: #fff;
+    }
+
+    @keyframes spinOnce {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Video Box */
+    .video-box-container {
+      flex: 1;
+      background-color: #fff3c4;
+      border-radius: 15px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-box {
+      width: 80%;
+      max-width: 800px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    .video-box:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="main-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <button onclick="playVideo(this, 'universe.mp4')">Video 1</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 2</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 3</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 4</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 5</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 6</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 7</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 8</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 9</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 10</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 11</button>
+      <button onclick="playVideo(this, 'universe.mp4')">Video 12</button>
+    </div>
+
+    <!-- Video Box -->
+    <div class="video-box-container">
+      <video id="mainVideo" src="universe.mp4" class="video-box" controls></video>
+    </div>
+  </div>
+
+  <script>
+    function playVideo(button, src) {
+      const video = document.getElementById('mainVideo');
+      video.src = src;
+      video.play();
+
+      const buttons = document.querySelectorAll('.sidebar button');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+    }
+
+    document.getElementById('mainVideo').addEventListener('click', function () {
+      if (this.requestFullscreen) {
+        this.requestFullscreen();
+      } else if (this.webkitRequestFullscreen) {
+        this.webkitRequestFullscreen();
+      } else if (this.msRequestFullscreen) {
+        this.msRequestFullscreen();
+      }
+    });
+  </script>
+</body>
+</html>

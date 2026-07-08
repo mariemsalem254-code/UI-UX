@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INK Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      grid-template-rows: auto 1fr;
+      grid-template-areas:
+        "sidebar header"
+        "sidebar main";
+      height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: #d4af37;
+      color: rgb(255, 255, 255);
+    }
+
+    .sidebar {
+      grid-area: sidebar;
+      background: #f4f4f4;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #111;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .widget {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .widget img {
+      width: 40px;
+      height: auto;
+      margin: 5px;
+      border-radius: 4px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .widget img:hover {
+      transform: scale(1.05);
+    }
+
+    .widget div {
+      display: flex;
+      justify-content: start;
+      flex-wrap: wrap;
+    }
+
+    .main {
+      grid-area: main;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .grid-item {
+      overflow: hidden;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .grid-item img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .grid-item:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="logo">INK</div>
+    <nav>
+      <a href="#">Portfolio</a><br />
+      <a href="#">About Us</a><br />
+      <a href="#">Blog</a><br />
+      <a href="#">Buy this Theme</a>
+    </nav>
+    <div class="widget">
+      <h4>A Text Widget</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eget quam non.</p>
+    </div>
+    <div class="widget">
+      <h4>Flickr</h4>
+      <div>
+        <img src="1.jpg" alt="thumb" />
+        <img src="2.jpg" alt="thumb" />
+        <img src="3.jpg" alt="thumb" />
+      </div>
+      <div>
+        <img src="4.jpg" alt="thumb" />
+        <img src="5.jpg" alt="thumb" />
+        <img src="p3.jpg" alt="thumb" />
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <nav>
+      <a href="#">All</a> |
+      <a href="#">Illustration</a> |
+      <a href="#">Motion</a> |
+      <a href="#">Photography</a> |
+      <a href="#">Print</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="grid-item"><img src="1.jpg" alt="Cityscape" /></div>
+    <div class="grid-item"><img src="2.jpg" alt="Park" /></div>
+    <div class="grid-item"><img src="3.jpg" alt="Coastal Town" /></div>
+    <div class="grid-item"><img src="4.jpg" alt="Business Cards" /></div>
+    <div class="grid-item"><img src="5.jpg" alt="Sound Design" /></div>
+    <div class="grid-item"><img src="p3.jpg" alt="Envelope" /></div>
+    <div class="grid-item"><img src="p4.jpg" alt="Notebook" /></div>
+    <div class="grid-item"><img src="p5.jpg" alt="FRMD Branding" /></div>
+    <div class="grid-item"><img src="p6.jpg" alt="Abstract" /></div>
+    <div class="grid-item"><img src="pexels-christina-morillo-1181210.jpg" alt="Now Twist" /></div>
+    <div class="grid-item"><img src="team-3-800x800.jpg" alt="Print Detail" /></div>
+    <div class="grid-item"><img src="laptop_top.jpg" alt="Pink Pattern" /></div>
+  </main>
+</body>
+</html>

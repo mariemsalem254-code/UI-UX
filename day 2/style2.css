@@ -1,0 +1,30 @@
+        body {
+            background-color: #f0f4f8; /* Light gray background */
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /* Align items to the top to avoid excessive vertical centering */
+            min-height: 100vh;
+            padding: 2rem; /* Add some padding around the whole content */
+            box-sizing: border-box;
+        }
+        .container {
+            background-color: #ffffff; /* White background for the main content area */
+            padding: 3rem;
+            border-radius: 1rem; /* Rounded corners for the main container */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Soft shadow */
+            max-width: 1000px; /* Max width for the container */
+            width: 100%;
+            text-align: center;
+        }
+        .card {
+            border: 1px solid #e2e8f0; /* Light gray border for cards */
+            border-radius: 0.75rem; /* Rounded corners for cards */
+            padding: 1.5rem;
+            background-color: #ffffff; /* White background for cards */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Subtle shadow for cards */
+            transition: transform 0.2s ease-in-out; /* Smooth hover effect */
+        }
+        .card:hover {
+            transform: translateY(-5px); /* Lift card on hover */
+        }
+        /* Removed custom laptop icon CSS as we are using image tags now */

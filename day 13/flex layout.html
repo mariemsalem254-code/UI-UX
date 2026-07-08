@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ITI Locations</title>
+
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .flex-wrapper {
+      display: flex;
+      align-items: center; /* vertical centering */
+      justify-content: space-between;
+    }
+
+    .left-side {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .left-side img {
+      max-width: 80%;
+      max-height: 400px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .right-side {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    h1 {
+      font-family: 'Georgia', serif;
+      color: #003366;
+      font-size: 36px;
+      margin-bottom: 5px;
+    }
+
+    p.subtitle {
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .locations-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .location-box {
+      flex: 1 1 calc(50% - 15px);
+      background: #e6e6e6;
+      padding: 15px;
+      border-radius: 6px;
+      box-sizing: border-box;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .location-box a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    .location-box a:hover {
+      color: #0077b6;
+    }
+
+    .footer-box {
+      background: #000;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+      border-radius: 6px;
+      width: 100%;
+    }
+
+    .footer-box h3 {
+      margin-top: 0;
+      color: #fff;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 24px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      color: #0077b6;
+    }
+  </style>
+</head>
+<body>
+
+<div class="flex-wrapper">
+  <!-- Left side: Map image -->
+  <div class="left-side">
+    <img src="map.jpg" alt="Map of Egypt with ITI locations">
+  </div>
+
+  <!-- Right side: Content -->
+  <div class="right-side">
+    <h1>ITI Locations</h1>
+    <p class="subtitle">ITI Main Locations all over the country</p>
+
+    <div class="locations-grid">
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Smart+Village" target="_blank">ITI - Smart Village</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Alexandria" target="_blank">ITI - Alexandria</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Assiut" target="_blank">ITI - Assiut</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Aswan" target="_blank">ITI - Aswan</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Ismailia" target="_blank">ITI - Ismailia</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Mansoura" target="_blank">ITI - Mansoura</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Menofia" target="_blank">ITI - Menofia</a></div>
+      <div class="location-box"><a href="https://maps.google.com/?q=ITI+Minya" target="_blank">ITI - Minya</a></div>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>28 Km by Cairo / Alexandria Desert Road, 6 October, BAH, Egypt</p>
+      <p>(+202) 353-55656</p>
+      <p>ITIinfo@iti.gov.eg</p>
+
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Slideshow</title>
+  <style>
+    #slideshow {
+      width: 800px;
+      height: 400px;
+      border: 2px solid #100f0f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+    button {
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="slideshow">
+    <img id="slide" src="" alt="Slide">
+  </div>
+
+  <button onclick="prevSlide()">Previous</button>
+  <button onclick="nextSlide()">Next</button>
+  <button onclick="startSlideshow()">Slide Show</button>
+  <button onclick="stopSlideshow()">Stop</button>
+<script src='C:\Users\MARIM\Downloads\NMU\day 9\images.js'></script>
+</body>
+</html>
